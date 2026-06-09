@@ -1,0 +1,30 @@
+order_id,customer_id,product_name,category,quantity,price,sales,profit,order_date,payment_mode,profit_status,sales_rank
+1001,c001,laptop,electronics,1,50000,50000.0,8000,2025-01-05,upi,profit,7.5
+1002,c002,mobile,electronics,2,25000,50000.0,7000,2025-05-01,upi,profit,7.5
+1003,c003,tablet,electronics,1,15000,15000.0,2500,2025-01-08,cash,profit,17.0
+1004,c004,monitor,electronics,1,12000,12000.0,-2000,2025-01-08,credit card,loss,20.0
+1005,c005,laptop,electronics,1,50000,50000.0,2000,2025-01-10,credit card,profit,7.5
+1006,c006,mobile,electronics,2,25000,50000.0,7000,2025-01-15,upi,profit,7.5
+1007,c007,keyboard,accessories,3,1200,3600.0,700,2025-01-15,cash,profit,27.0
+1008,c008,headphones,accessories,2,2000,4000.0,800,2025-01-20,cash,profit,26.0
+1009,c009,laptop,electronics,1,50000,50000.0,9000,2025-01-25,upi,profit,7.5
+1010,c010,monitor,electronics,1,12000,12000.0,1800,2025-01-25,credit card,profit,20.0
+1011,c011,tablet,electronics,2,15000,30000.0,4500,2025-02-01,upi,profit,15.0
+1012,c012,mouse,accessories,5,500,2500.0,500,2025-01-02,cash,profit,29.0
+1013,c013,laptop,electronics,1,50000,50000.0,8500,2025-02-05,credit card,profit,7.5
+1014,c014,mobile,electronics,2,25000,50000.0,7500,2025-02-05,upi,profit,7.5
+1015,c015,keyboard,accessories,4,1200,4800.0,900,2025-02-10,cash,profit,24.5
+1016,c016,monitor,electronics,1,12000,12000.0,1500,2025-02-15,credit card,profit,20.0
+1017,c017,headphones,accessories,3,2000,6000.0,1200,2025-02-15,upi,profit,23.0
+1018,c018,tablet,electronics,2,15000,30000.0,4000,2025-02-20,cash,profit,15.0
+1019,c019,laptop,electronics,1,50000,50000.0,8000,2025-02-20,credit card,profit,7.5
+1020,c020,mouse,accessories,6,500,3000.0,400,2025-02-25,cash,profit,28.0
+1021,c021,mobile,electronics,2,25000,50000.0,6500,2025-03-01,upi,profit,7.5
+1022,c002,laptop,electronics,1,50000,50000.0,8500,2025-01-03,upi,profit,7.5
+1023,c003,monitor,electronics,1,12000,12000.0,2000,2025-03-05,credit card,profit,20.0
+1024,c004,keyboard,accessories,4,1200,4800.0,900,2025-03-05,cash,profit,24.5
+1025,c005,tablet,electronics,2,15000,30000.0,4000,2025-03-10,cash,profit,15.0
+1026,c006,laptop,electronics,1,50000,50000.0,500,2025-03-15,upi,profit,7.5
+1027,c007,mobile,electronics,3,25000,75000.0,10000,2025-03-15,credit card,profit,1.0
+1028,c008,monitor,electronics,1,12000,12000.0,1500,2025-03-20,cash,profit,20.0
+1029,c009,laptop,electronics,1,50000,50000.0,8000,2025-03-20,upi,profit,7.5

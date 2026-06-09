@@ -1,0 +1,21 @@
+customer_id,customer_name,email,city,state,signup_date
+c001,rahul rout,rahul@gmail.com,puri,odisha,2024-01-15
+c002,priya dash,priya@gmail.com,bhubaneswar,odisha,2024-02-15
+c003,anjali sahoo,anjali@gmail.com,cuttack,odisha,2024-03-20
+c004,amit nayak,unknown,berhampur,odisha,2024-03-20
+c005,sneha patra,sneha@gmail.com,rourkela,odisha,2024-04-10
+c006,rahul rout,rahul@gmail.com,puri,odisha,2024-01-15
+c007,vikash das,vikash@gmail.com,cuttack,odisha,2024-05-01
+c008,komal singh,komal@gmail.com,bhubaneswar,odisha,2024-01-06
+c009,rohan,rohan@gmail.com,puri,odisha,2024-07-05
+c010,meera sharma,unknown,rourkela,odisha,2024-07-10
+c011,arjun das,arjun@gmail.com,sambalpur,odisha,2024-08-01
+c012,pooja nayak,pooja@gmail.com,berhampur,odisha,2024-08-15
+c013,suresh patra,suresh@gmail.com,puri,odisha,2024-09-01
+c014,neha,neha@gmail.com,cuttack,odisha,2024-10-05
+c015,ajay kumar,ajay@gmail.com,bhubaneswar,odisha,2024-11-01
+c016,tina das,tina@gmail.com,rourkela,odisha,2024-11-15
+c017,deepak rout,deepak@gmail.com,sambalpur,odisha,2024-12-01
+c018,ritu sahoo,ritu@gmail.com,puri,odisha,2025-01-05
+c019,karan das,karan@gmail.com,cuttack,odisha,2025-01-15
+c020,payal mohanty,payal@gmail.com,berhampur,odisha,2025-02-01
